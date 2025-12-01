@@ -1,0 +1,10 @@
+flask
+requests
+numpy
+pygame
+imutils
+opencv-python
+opencv-contrib-python
+pillow
+tensorflow
+keras

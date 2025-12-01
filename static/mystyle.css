@@ -1,0 +1,98 @@
+/* Neon theme for whole front-end */
+:root{
+  --bg-dark-1: #0b0f17; /* deep midnight */
+  --bg-dark-2: #0f0b1a; /* deep purple/black */
+  --neon-green: #39ff14;
+  --neon-cyan: #00fff6;
+  --neon-magenta: #ff00ff;
+  --neon-accent: #9bff00;
+  --neon-yellow: #ffd700;
+  --text: #e6f9ff;
+}
+
+/* Global reset */
+*{box-sizing: border-box;}
+body{
+  font-family: 'Roboto', sans-serif;
+  margin:0;padding:0;
+  background: radial-gradient(circle at 10% 10%, rgba(0,255,255,0.04), transparent 100%),
+              linear-gradient(120deg, var(--bg-dark-1), var(--bg-dark-2));
+  color: var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Neon glow helper */
+.neon-glow{
+  text-shadow: 0 0 12px rgba(0,255,246,0.25), 0 0 30px rgba(57,255,20,0.08);
+}
+
+/* Navbar */
+.navbar{
+  background: rgba(6,6,11,0.45);
+  border-bottom: 1px solid rgba(0,255,246,0.06);
+  backdrop-filter: blur(6px);
+}
+
+.navbar .title{ color: var(--neon-cyan); text-shadow: 0 0 8px rgba(0,255,246,0.25);} 
+
+.navbar .menu a{
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 8px 12px; margin-right:6px; border-radius:8px;
+  transition: transform .15s ease, box-shadow .2s ease, background-color .15s;
+}
+
+.navbar .menu a:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(57,255,20,0.18), 0 0 40px rgba(0,255,246,0.08);
+  background: linear-gradient(90deg, rgba(57,255,20,0.06), rgba(0,255,246,0.02));
+}
+
+/* Buttons -- neon primary look */
+.btn-neon{
+  display:inline-block; padding:10px 18px; border-radius:10px;
+   color:#020b08; font-weight:600; text-decoration:none;
+  box-shadow: 0 0 12px rgba(57,255,20,0.25), inset 0 -6px 24px rgba(0,0,0,0.12);
+  transition: transform .15s ease, filter .15s ease;
+}
+.btn-neon:hover{ transform:translateY(-6px); filter:brightness(1.05); }
+
+/* Cards/tiles */
+.card-neon{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:12px; padding:20px; box-shadow: 0 8px 30px rgba(0,0,0,0.6), 0 0 36px rgba(0,255,246,0.02) ;
+  border: 1px solid rgba(0,255,246,0.06);
+}
+
+/* Inputs */
+.input-neon{
+   border:1px solid rgba(0,255,246,0.06); padding:8px 12px; color: var(--text); border-radius:8px;
+  box-shadow: 0 0 8px rgba(0,255,246,0.03) inset;
+}
+
+/* Footer */
+.footer{ background: linear-gradient(90deg, rgba(0,0,0,0.6), rgba(0,0,0,0.7)); color: var(--text); border-top: 1px solid rgba(0,255,246,0.06);} 
+
+/* Video / frames / detectors */
+.video-frame{ border-radius:8px; border: 1px solid rgba(0,255,246,0.1); box-shadow: 0 0 24px rgba(0,255,246,0.06); }
+
+/* Accent utilities */
+.accent-1{ color: var(--neon-green); text-shadow: 0 0 8px rgba(57,255,20,0.35);}  /* primary green */
+.accent-2{ color: var(--neon-cyan); text-shadow: 0 0 10px rgba(0,255,246,0.18);}   /* cyan */
+.accent-3{ color: var(--neon-magenta); text-shadow: 0 0 10px rgba(255,0,255,0.14);} /* magenta */
+
+/* small improvements for older templates */
+#nav a{ background-color: transparent; color: var(--text); border-radius:8px; }
+#nav a:hover{ box-shadow: 0 0 18px rgba(57,255,20,0.12); transform:translateY(-2px); }
+
+/* Make forms / content responsive */
+.container { padding: 24px; }
+
+/* Links and icons */
+a:hover { color: var(--neon-green);} 
+
+/* Ensure strong contrast for text */
+h1,h2,h3,h4 { color: var(--text); }
+
+/* Accessibility — focus outlines */
+:focus{ outline: 3px solid rgba(0,255,246,0.12); outline-offset:2px; }
